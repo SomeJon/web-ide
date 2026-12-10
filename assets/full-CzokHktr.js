@@ -9,7 +9,7 @@ import{n as e}from"./rolldown-runtime-COiEfhsA.js";import{a as t}from"./fs-DrSDs
 CHIP Nand {
     IN a, b;
     OUT out;
-    
+
     PARTS:
     BUILTIN Nand;
 }`,s=`// This file is part of www.nand2tetris.org
@@ -17,6 +17,8 @@ CHIP Nand {
 // by Nisan and Schocken, MIT Press.
 // File name: Nand.tst
 
+load Nand.hdl,
+compare-to Nand.cmp,
 output-list a b out;
 
 set a 0,
@@ -37,13 +39,13 @@ output;
 set a 1,
 set b 1,
 eval,
-output;`,ee=`| a | b |out|
+output;`,c=`| a | b |out|
 | 0 | 0 | 1 |
 | 0 | 1 | 1 |
 | 1 | 0 | 1 |
-| 1 | 1 | 0 |`,te=`|in |out|
+| 1 | 1 | 0 |`,ee=`|in |out|
 | 0 | 1 |
-| 1 | 0 |`,ne=`// This file is part of www.nand2tetris.org
+| 1 | 0 |`,te=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Not.hdl
@@ -57,7 +59,7 @@ CHIP Not {
 
     PARTS:
     //// Replace this comment with your code.
-}`,re=`// This file is part of www.nand2tetris.org
+}`,ne=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Not.tst
@@ -72,7 +74,7 @@ output;
 
 set in 1,
 eval,
-output;`,ie=`// This file is part of www.nand2tetris.org
+output;`,re=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: And.hdl
@@ -86,7 +88,7 @@ CHIP And {
     
     PARTS:
     //// Replace this comment with your code.
-}`,ae=`// This file is part of www.nand2tetris.org
+}`,ie=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: And.tst
@@ -113,15 +115,15 @@ output;
 set a 1,
 set b 1,
 eval,
-output;`,oe=`| a | b |out|
+output;`,ae=`| a | b |out|
 | 0 | 0 | 0 |
 | 0 | 1 | 0 |
 | 1 | 0 | 0 |
-| 1 | 1 | 1 |`,se=`| a | b |out|
+| 1 | 1 | 1 |`,oe=`| a | b |out|
 | 0 | 0 | 0 |
 | 0 | 1 | 1 |
 | 1 | 0 | 1 |
-| 1 | 1 | 1 |`,ce=`// This file is part of www.nand2tetris.org
+| 1 | 1 | 1 |`,se=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Or.hdl
@@ -135,7 +137,7 @@ CHIP Or {
 
     PARTS:
     //// Replace this comment with your code.
-}`,le=`// This file is part of www.nand2tetris.org
+}`,ce=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Or.tst
@@ -162,11 +164,11 @@ output;
 set a 1,
 set b 1,
 eval,
-output;`,ue=`| a | b |out|
+output;`,le=`| a | b |out|
 | 0 | 0 | 0 |
 | 0 | 1 | 1 |
 | 1 | 0 | 1 |
-| 1 | 1 | 0 |`,de=`// This file is part of www.nand2tetris.org
+| 1 | 1 | 0 |`,ue=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Xor.hdl
@@ -180,7 +182,7 @@ CHIP Xor {
 
     PARTS:
     //// Replace this comment with your code.
-}`,c=`// This file is part of www.nand2tetris.org
+}`,de=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Xor.tst
@@ -207,7 +209,7 @@ output;
 set a 1,
 set b 1,
 eval,
-output;`,l=`| a | b |sel|out|
+output;`,fe=`| a | b |sel|out|
 | 0 | 0 | 0 | 0 |
 | 0 | 0 | 1 | 0 |
 | 0 | 1 | 0 | 0 |
@@ -215,7 +217,7 @@ output;`,l=`| a | b |sel|out|
 | 1 | 0 | 0 | 1 |
 | 1 | 0 | 1 | 0 |
 | 1 | 1 | 0 | 1 |
-| 1 | 1 | 1 | 1 |`,u=`// This file is part of www.nand2tetris.org
+| 1 | 1 | 1 | 1 |`,pe=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Mux.hdl
@@ -229,7 +231,7 @@ CHIP Mux {
 
     PARTS:
     //// Replace this comment with your code.
-}`,d=`// This file is part of www.nand2tetris.org
+}`,me=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Mux.tst
@@ -276,7 +278,7 @@ output;
 
 set sel 1,
 eval,
-output;`,f=`// This file is part of www.nand2tetris.org
+output;`,he=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: DMux.hdl
@@ -291,7 +293,7 @@ CHIP DMux {
 
     PARTS:
     //// Replace this comment with your code.
-}`,p=`// This file is part of www.nand2tetris.org
+}`,l=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: DMux.tst
@@ -316,11 +318,11 @@ output;
 
 set sel 1,
 eval,
-output;`,m=`|in |sel| a | b |
+output;`,u=`|in |sel| a | b |
 | 0 | 0 | 0 | 0 |
 | 0 | 1 | 0 | 0 |
 | 1 | 0 | 1 | 0 |
-| 1 | 1 | 0 | 1 |`,h=`// This file is part of www.nand2tetris.org
+| 1 | 1 | 0 | 1 |`,d=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Not16.hdl
@@ -335,7 +337,7 @@ CHIP Not16 {
 
     PARTS:
     //// Replace this comment with your code.
-}`,g=`// This file is part of www.nand2tetris.org
+}`,f=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Not16.tst
@@ -362,12 +364,12 @@ output;
 
 set in %B0001001000110100,
 eval,
-output;`,_=`|        in        |       out        |
+output;`,p=`|        in        |       out        |
 | 0000000000000000 | 1111111111111111 |
 | 1111111111111111 | 0000000000000000 |
 | 1010101010101010 | 0101010101010101 |
 | 0011110011000011 | 1100001100111100 |
-| 0001001000110100 | 1110110111001011 |`,v=`// This file is part of www.nand2tetris.org
+| 0001001000110100 | 1110110111001011 |`,m=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: And16.hdl
@@ -382,7 +384,7 @@ CHIP And16 {
 
     PARTS:
     //// Replace this comment with your code.
-}`,y=`// This file is part of www.nand2tetris.org
+}`,h=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: And16.tst
@@ -419,19 +421,19 @@ output;
 set a %B0001001000110100,
 set b %B1001100001110110,
 eval,
-output;`,b=`|        a         |        b         |       out        |
+output;`,g=`|        a         |        b         |       out        |
 | 0000000000000000 | 0000000000000000 | 0000000000000000 |
 | 0000000000000000 | 1111111111111111 | 0000000000000000 |
 | 1111111111111111 | 1111111111111111 | 1111111111111111 |
 | 1010101010101010 | 0101010101010101 | 0000000000000000 |
 | 0011110011000011 | 0000111111110000 | 0000110011000000 |
-| 0001001000110100 | 1001100001110110 | 0001000000110100 |`,x=`|        a         |        b         |       out        |
+| 0001001000110100 | 1001100001110110 | 0001000000110100 |`,_=`|        a         |        b         |       out        |
 | 0000000000000000 | 0000000000000000 | 0000000000000000 |
 | 0000000000000000 | 1111111111111111 | 1111111111111111 |
 | 1111111111111111 | 1111111111111111 | 1111111111111111 |
 | 1010101010101010 | 0101010101010101 | 1111111111111111 |
 | 0011110011000011 | 0000111111110000 | 0011111111110011 |
-| 0001001000110100 | 1001100001110110 | 1001101001110110 |`,S=`// This file is part of www.nand2tetris.org
+| 0001001000110100 | 1001100001110110 | 1001101001110110 |`,v=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Or16.hdl
@@ -446,7 +448,7 @@ CHIP Or16 {
 
     PARTS:
     //// Replace this comment with your code.
-}`,C=`// This file is part of www.nand2tetris.org
+}`,y=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Or16.tst
@@ -483,7 +485,7 @@ output;
 set a %B0001001000110100,
 set b %B1001100001110110,
 eval,
-output;`,w=`|        a         |        b         |sel|       out        |
+output;`,b=`|        a         |        b         |sel|       out        |
 | 0000000000000000 | 0000000000000000 | 0 | 0000000000000000 |
 | 0000000000000000 | 0000000000000000 | 1 | 0000000000000000 |
 | 0000000000000000 | 0001001000110100 | 0 | 0000000000000000 |
@@ -491,7 +493,7 @@ output;`,w=`|        a         |        b         |sel|       out        |
 | 1001100001110110 | 0000000000000000 | 0 | 1001100001110110 |
 | 1001100001110110 | 0000000000000000 | 1 | 0000000000000000 |
 | 1010101010101010 | 0101010101010101 | 0 | 1010101010101010 |
-| 1010101010101010 | 0101010101010101 | 1 | 0101010101010101 |`,T=`// This file is part of www.nand2tetris.org
+| 1010101010101010 | 0101010101010101 | 1 | 0101010101010101 |`,x=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Mux16.hdl
@@ -506,7 +508,7 @@ CHIP Mux16 {
 
     PARTS:
     //// Replace this comment with your code.
-}`,E=`// This file is part of www.nand2tetris.org
+}`,S=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Mux16.tst
@@ -553,7 +555,7 @@ output;
 
 set sel 1,
 eval,
-output;`,D=`|        a         |        b         |        c         |        d         | sel  |       out        |
+output;`,C=`|        a         |        b         |        c         |        d         | sel  |       out        |
 | 0000000000000000 | 0000000000000000 | 0000000000000000 | 0000000000000000 |  00  | 0000000000000000 |
 | 0000000000000000 | 0000000000000000 | 0000000000000000 | 0000000000000000 |  01  | 0000000000000000 |
 | 0000000000000000 | 0000000000000000 | 0000000000000000 | 0000000000000000 |  10  | 0000000000000000 |
@@ -561,7 +563,7 @@ output;`,D=`|        a         |        b         |        c         |        d 
 | 0001001000110100 | 1001100001110110 | 1010101010101010 | 0101010101010101 |  00  | 0001001000110100 |
 | 0001001000110100 | 1001100001110110 | 1010101010101010 | 0101010101010101 |  01  | 1001100001110110 |
 | 0001001000110100 | 1001100001110110 | 1010101010101010 | 0101010101010101 |  10  | 1010101010101010 |
-| 0001001000110100 | 1001100001110110 | 1010101010101010 | 0101010101010101 |  11  | 0101010101010101 |`,O=`// This file is part of www.nand2tetris.org
+| 0001001000110100 | 1001100001110110 | 1010101010101010 | 0101010101010101 |  11  | 0101010101010101 |`,w=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Mux4Way16.hdl
@@ -578,7 +580,7 @@ CHIP Mux4Way16 {
     
     PARTS:
     //// Replace this comment with your code.
-}`,k=`// This file is part of www.nand2tetris.org
+}`,T=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Mux4Way16.tst
@@ -625,7 +627,7 @@ output;
 
 set sel 3,
 eval,
-output;`,A=`|        a         |        b         |        c         |        d         |        e         |        f         |        g         |        h         |  sel  |       out        |
+output;`,E=`|        a         |        b         |        c         |        d         |        e         |        f         |        g         |        h         |  sel  |       out        |
 | 0000000000000000 | 0000000000000000 | 0000000000000000 | 0000000000000000 | 0000000000000000 | 0000000000000000 | 0000000000000000 | 0000000000000000 |  000  | 0000000000000000 |
 | 0000000000000000 | 0000000000000000 | 0000000000000000 | 0000000000000000 | 0000000000000000 | 0000000000000000 | 0000000000000000 | 0000000000000000 |  001  | 0000000000000000 |
 | 0000000000000000 | 0000000000000000 | 0000000000000000 | 0000000000000000 | 0000000000000000 | 0000000000000000 | 0000000000000000 | 0000000000000000 |  010  | 0000000000000000 |
@@ -641,7 +643,7 @@ output;`,A=`|        a         |        b         |        c         |        d 
 | 0001001000110100 | 0010001101000101 | 0011010001010110 | 0100010101100111 | 0101011001111000 | 0110011110001001 | 0111100010011010 | 1000100110101011 |  100  | 0101011001111000 |
 | 0001001000110100 | 0010001101000101 | 0011010001010110 | 0100010101100111 | 0101011001111000 | 0110011110001001 | 0111100010011010 | 1000100110101011 |  101  | 0110011110001001 |
 | 0001001000110100 | 0010001101000101 | 0011010001010110 | 0100010101100111 | 0101011001111000 | 0110011110001001 | 0111100010011010 | 1000100110101011 |  110  | 0111100010011010 |
-| 0001001000110100 | 0010001101000101 | 0011010001010110 | 0100010101100111 | 0101011001111000 | 0110011110001001 | 0111100010011010 | 1000100110101011 |  111  | 1000100110101011 |`,j=`// This file is part of www.nand2tetris.org
+| 0001001000110100 | 0010001101000101 | 0011010001010110 | 0100010101100111 | 0101011001111000 | 0110011110001001 | 0111100010011010 | 1000100110101011 |  111  | 1000100110101011 |`,D=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Mux8Way16.hdl
@@ -664,7 +666,7 @@ CHIP Mux8Way16 {
 
     PARTS:
     //// Replace this comment with your code.
-}`,M=`// This file is part of www.nand2tetris.org
+}`,O=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Mux8Way16.tst
@@ -751,7 +753,7 @@ output;
 
 set sel 7,
 eval,
-output;`,N=`// This file is part of www.nand2tetris.org
+output;`,k=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: DMux4Way.hdl
@@ -768,7 +770,7 @@ CHIP DMux4Way {
 
     PARTS:
     //// Replace this comment with your code.
-}`,P=`// This file is part of www.nand2tetris.org
+}`,A=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: DMux4Way.tst
@@ -809,7 +811,7 @@ output;
 
 set sel %B11,
 eval,
-output;`,F=`|in | sel  | a | b | c | d |
+output;`,j=`|in | sel  | a | b | c | d |
 | 0 |  00  | 0 | 0 | 0 | 0 |
 | 0 |  01  | 0 | 0 | 0 | 0 |
 | 0 |  10  | 0 | 0 | 0 | 0 |
@@ -817,7 +819,7 @@ output;`,F=`|in | sel  | a | b | c | d |
 | 1 |  00  | 1 | 0 | 0 | 0 |
 | 1 |  01  | 0 | 1 | 0 | 0 |
 | 1 |  10  | 0 | 0 | 1 | 0 |
-| 1 |  11  | 0 | 0 | 0 | 1 |`,I=`// This file is part of www.nand2tetris.org
+| 1 |  11  | 0 | 0 | 0 | 1 |`,M=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: DMux8Way.hdl
@@ -838,7 +840,7 @@ CHIP DMux8Way {
 
     PARTS:
     //// Replace this comment with your code.
-}`,L=`// This file is part of www.nand2tetris.org
+}`,N=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: DMux8Way.tst
@@ -911,7 +913,7 @@ output;
 
 set sel %B111,
 eval,
-output;`,R=`|in |  sel  | a | b | c | d | e | f | g | h |
+output;`,P=`|in |  sel  | a | b | c | d | e | f | g | h |
 | 0 |  000  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 0 |  001  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 0 |  010  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -927,12 +929,12 @@ output;`,R=`|in |  sel  | a | b | c | d | e | f | g | h |
 | 1 |  100  | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
 | 1 |  101  | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 | 1 |  110  | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 1 |  111  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |`,z=`|     in     |out|
+| 1 |  111  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |`,F=`|     in     |out|
 |  00000000  | 0 |
 |  11111111  | 1 |
 |  00010000  | 1 |
 |  00000001  | 1 |
-|  00100110  | 1 |`,B=`// This file is part of www.nand2tetris.org
+|  00100110  | 1 |`,I=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Or8Way.hdl
@@ -946,7 +948,7 @@ CHIP Or8Way {
 
     PARTS:
     //// Replace this comment with your code.
-}`,V=`// This file is part of www.nand2tetris.org
+}`,L=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Or8Way.tst
@@ -973,7 +975,7 @@ output;
 
 set in %B00100110,
 eval,
-output;`,H=e({BUILTIN_CHIPS:()=>fe,CHIPS:()=>U,resetFiles:()=>pe,resetTests:()=>me}),U={"Nand.tst":s,"Nand.cmp":ee,"Not.hdl":ne,"Not.tst":re,"Not.cmp":te,"And.hdl":ie,"And.tst":ae,"And.cmp":oe,"Or.hdl":ce,"Or.tst":le,"Or.cmp":se,"Xor.hdl":de,"Xor.tst":c,"Xor.cmp":ue,"Mux.hdl":u,"Mux.tst":d,"Mux.cmp":l,"DMux.hdl":f,"DMux.tst":p,"DMux.cmp":m,"Not16.hdl":h,"Not16.tst":g,"Not16.cmp":_,"And16.hdl":v,"And16.tst":y,"And16.cmp":b,"Or16.hdl":S,"Or16.tst":C,"Or16.cmp":x,"Mux16.hdl":T,"Mux16.tst":E,"Mux16.cmp":w,"Mux4Way16.hdl":O,"Mux4Way16.tst":k,"Mux4Way16.cmp":D,"Mux8Way16.hdl":j,"Mux8Way16.tst":M,"Mux8Way16.cmp":A,"DMux4Way.hdl":N,"DMux4Way.tst":P,"DMux4Way.cmp":F,"DMux8Way.hdl":I,"DMux8Way.tst":L,"DMux8Way.cmp":R,"Or8Way.hdl":B,"Or8Way.tst":V,"Or8Way.cmp":z},fe={Nand:o};async function pe(e){await e.pushd(`/projects/01`),await t(e,U),await e.popd()}async function me(e){await e.pushd(`/projects/01`),await i(e,U,`.tst`),await i(e,U,`.cmp`),await e.popd()}var he=`// This file is part of www.nand2tetris.org
+output;`,R=e({BUILTIN_CHIPS:()=>ge,CHIPS:()=>z,resetFiles:()=>_e,resetTests:()=>ve}),z={"Nand.hdl":o,"Nand.tst":s,"Nand.cmp":c,"Not.hdl":te,"Not.tst":ne,"Not.cmp":ee,"And.hdl":re,"And.tst":ie,"And.cmp":ae,"Or.hdl":se,"Or.tst":ce,"Or.cmp":oe,"Xor.hdl":ue,"Xor.tst":de,"Xor.cmp":le,"Mux.hdl":pe,"Mux.tst":me,"Mux.cmp":fe,"DMux.hdl":he,"DMux.tst":l,"DMux.cmp":u,"Not16.hdl":d,"Not16.tst":f,"Not16.cmp":p,"And16.hdl":m,"And16.tst":h,"And16.cmp":g,"Or16.hdl":v,"Or16.tst":y,"Or16.cmp":_,"Mux16.hdl":x,"Mux16.tst":S,"Mux16.cmp":b,"Mux4Way16.hdl":w,"Mux4Way16.tst":T,"Mux4Way16.cmp":C,"Mux8Way16.hdl":D,"Mux8Way16.tst":O,"Mux8Way16.cmp":E,"DMux4Way.hdl":k,"DMux4Way.tst":A,"DMux4Way.cmp":j,"DMux8Way.hdl":M,"DMux8Way.tst":N,"DMux8Way.cmp":P,"Or8Way.hdl":I,"Or8Way.tst":L,"Or8Way.cmp":F},ge={Nand:o};async function _e(e){await e.pushd(`/projects/01`),await t(e,z),await e.popd()}async function ve(e){await e.pushd(`/projects/01`),await i(e,z,`.tst`),await i(e,z,`.cmp`),await e.popd()}var ye=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: HalfAdder.hdl
@@ -987,11 +989,11 @@ CHIP HalfAdder {
 
     PARTS:
     //// Replace this comment with your code.
-}`,ge=`| a | b |sum|car|
+}`,be=`| a | b |sum|car|
 | 0 | 0 | 0 | 0 |
 | 0 | 1 | 1 | 0 |
 | 1 | 0 | 1 | 0 |
-| 1 | 1 | 0 | 1 |`,_e=`// This file is part of www.nand2tetris.org
+| 1 | 1 | 0 | 1 |`,xe=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: HalfAdder.tst
@@ -1018,7 +1020,7 @@ output;
 set a 1,
 set b 1,
 eval,
-output;`,ve=`// This file is part of www.nand2tetris.org
+output;`,Se=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: FullAdder.hdl
@@ -1032,7 +1034,7 @@ CHIP FullAdder {
 
     PARTS:
     //// Replace this comment with your code.
-}`,ye=`| a | b | c |sum|carry|
+}`,Ce=`| a | b | c |sum|carry|
 | 0 | 0 | 0 | 0 |  0  |
 | 0 | 0 | 1 | 1 |  0  |
 | 0 | 1 | 0 | 1 |  0  |
@@ -1040,7 +1042,7 @@ CHIP FullAdder {
 | 1 | 0 | 0 | 1 |  0  |
 | 1 | 0 | 1 | 0 |  1  |
 | 1 | 1 | 0 | 0 |  1  |
-| 1 | 1 | 1 | 1 |  1  |`,be=`// This file is part of www.nand2tetris.org
+| 1 | 1 | 1 | 1 |  1  |`,we=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: FullAdder.tst
@@ -1085,7 +1087,7 @@ output;
 
 set c 1,
 eval,
-output;`,xe=`// This file is part of www.nand2tetris.org
+output;`,Te=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Add16.hdl
@@ -1099,13 +1101,13 @@ CHIP Add16 {
 
     PARTS:
     //// Replace this comment with your code.
-}`,Se=`|        a         |        b         |       out        |
+}`,Ee=`|        a         |        b         |       out        |
 | 0000000000000000 | 0000000000000000 | 0000000000000000 |
 | 0000000000000000 | 1111111111111111 | 1111111111111111 |
 | 1111111111111111 | 1111111111111111 | 1111111111111110 |
 | 1010101010101010 | 0101010101010101 | 1111111111111111 |
 | 0011110011000011 | 0000111111110000 | 0100110010110011 |
-| 0001001000110100 | 1001100001110110 | 1010101010101010 |`,Ce=`// This file is part of www.nand2tetris.org
+| 0001001000110100 | 1001100001110110 | 1010101010101010 |`,De=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Add16.tst
@@ -1142,7 +1144,7 @@ output;
 set a %B0001001000110100,
 set b %B1001100001110110,
 eval,
-output;`,we=`// This file is part of www.nand2tetris.org
+output;`,Oe=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Inc16.hdl
@@ -1156,12 +1158,12 @@ CHIP Inc16 {
 
     PARTS:
     //// Replace this comment with your code.
-}`,Te=`|        in        |       out        |
+}`,ke=`|        in        |       out        |
 | 0000000000000000 | 0000000000000001 |
 | 1111111111111111 | 0000000000000000 |
 | 0000000000000101 | 0000000000000110 |
 | 1111111111111011 | 1111111111111100 |
-`,Ee=`// This file is part of www.nand2tetris.org
+`,Ae=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Inc16.tst
@@ -1184,7 +1186,7 @@ output;
 
 set in %B1111111111111011,  // in = -5
 eval,
-output;`,De=`// This file is part of www.nand2tetris.org
+output;`,je=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: ALU.hdl
@@ -1228,7 +1230,7 @@ CHIP ALU {
 
     PARTS:
     //// Replace this comment with your code.
-}`,Oe=`|        x         |        y         |zx |nx |zy |ny | f |no |       out        |zr |ng |
+}`,Me=`|        x         |        y         |zx |nx |zy |ny | f |no |       out        |zr |ng |
 | 0000000000000000 | 1111111111111111 | 1 | 0 | 1 | 0 | 1 | 0 | 0000000000000000 | 1 | 0 |
 | 0000000000000000 | 1111111111111111 | 1 | 1 | 1 | 1 | 1 | 1 | 0000000000000001 | 0 | 0 |
 | 0000000000000000 | 1111111111111111 | 1 | 1 | 1 | 0 | 1 | 0 | 1111111111111111 | 0 | 1 |
@@ -1264,7 +1266,7 @@ CHIP ALU {
 | 0000000000010001 | 0000000000000011 | 0 | 1 | 0 | 0 | 1 | 1 | 0000000000001110 | 0 | 0 |
 | 0000000000010001 | 0000000000000011 | 0 | 0 | 0 | 1 | 1 | 1 | 1111111111110010 | 0 | 1 |
 | 0000000000010001 | 0000000000000011 | 0 | 0 | 0 | 0 | 0 | 0 | 0000000000000001 | 0 | 0 |
-| 0000000000010001 | 0000000000000011 | 0 | 1 | 0 | 1 | 0 | 1 | 0000000000010011 | 0 | 0 |`,ke=`// This file is part of www.nand2tetris.org
+| 0000000000010001 | 0000000000000011 | 0 | 1 | 0 | 1 | 0 | 1 | 0000000000010011 | 0 | 0 |`,Ne=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: ALU.tst
@@ -1637,7 +1639,7 @@ set ny 1,
 set f  0,
 set no 1,
 eval,
-output;`,Ae=`// This file is part of www.nand2tetris.org
+output;`,Pe=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: ALU-basic.tst
@@ -1979,7 +1981,7 @@ set ny 1,
 set f  0,
 set no 1,
 eval,
-output;`,je=`|        x         |        y         |zx |nx |zy |ny | f |no |       out        |
+output;`,Fe=`|        x         |        y         |zx |nx |zy |ny | f |no |       out        |
 | 0000000000000000 | 1111111111111111 | 1 | 0 | 1 | 0 | 1 | 0 | 0000000000000000 |
 | 0000000000000000 | 1111111111111111 | 1 | 1 | 1 | 1 | 1 | 1 | 0000000000000001 |
 | 0000000000000000 | 1111111111111111 | 1 | 1 | 1 | 0 | 1 | 0 | 1111111111111111 |
@@ -2015,23 +2017,79 @@ output;`,je=`|        x         |        y         |zx |nx |zy |ny | f |no |    
 | 0101101110100000 | 0001111011010010 | 0 | 1 | 0 | 0 | 1 | 1 | 0011110011001110 |
 | 0101101110100000 | 0001111011010010 | 0 | 0 | 0 | 1 | 1 | 1 | 1100001100110010 |
 | 0101101110100000 | 0001111011010010 | 0 | 0 | 0 | 0 | 0 | 0 | 0001101010000000 |
-| 0101101110100000 | 0001111011010010 | 0 | 1 | 0 | 1 | 0 | 1 | 0101111111110010 |`,Me=e({BUILTIN_CHIPS:()=>Ne,CHIPS:()=>W,resetFiles:()=>Pe,resetTests:()=>Fe}),W={"HalfAdder.hdl":he,"HalfAdder.tst":_e,"HalfAdder.cmp":ge,"FullAdder.hdl":ve,"FullAdder.tst":be,"FullAdder.cmp":ye,"Add16.hdl":xe,"Add16.tst":Ce,"Add16.cmp":Se,"Inc16.hdl":we,"Inc16.tst":Ee,"Inc16.cmp":Te,"ALU.hdl":De,"ALU.tst":ke,"ALU.cmp":Oe,"ALU-basic.tst":Ae,"ALU-basic.cmp":je},Ne={};async function Pe(e){await e.pushd(`/projects/02`),await t(e,W),await e.popd()}async function Fe(e){await e.pushd(`/projects/02`),await i(e,W,`.tst`),await i(e,W,`.cmp`),await e.popd()}var Ie=`// This file is part of www.nand2tetris.org
+| 0101101110100000 | 0001111011010010 | 0 | 1 | 0 | 1 | 0 | 1 | 0101111111110010 |`,B=e({BUILTIN_CHIPS:()=>Ie,CHIPS:()=>V,resetFiles:()=>Le,resetTests:()=>Re}),V={"HalfAdder.hdl":ye,"HalfAdder.tst":xe,"HalfAdder.cmp":be,"FullAdder.hdl":Se,"FullAdder.tst":we,"FullAdder.cmp":Ce,"Add16.hdl":Te,"Add16.tst":De,"Add16.cmp":Ee,"Inc16.hdl":Oe,"Inc16.tst":Ae,"Inc16.cmp":ke,"ALU.hdl":je,"ALU.tst":Ne,"ALU.cmp":Me,"ALU-basic.tst":Pe,"ALU-basic.cmp":Fe},Ie={};async function Le(e){await e.pushd(`/projects/02`),await t(e,V),await e.popd()}async function Re(e){await e.pushd(`/projects/02`),await i(e,V,`.tst`),await i(e,V,`.cmp`),await e.popd()}var H=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: DFF.hdl
+
 /**
- * Data Flip-flop:
- * maintains its current value:
+ * Data Flip-Flop:
  * out(t+1) = in(t)
  */
 CHIP DFF {
-    IN  in;
+    IN in;
     OUT out;
 
     PARTS:
     BUILTIN DFF;
-    CLOCKED in;
-}`,Le=`// This file is part of www.nand2tetris.org
+}`,ze=`// This file is part of www.nand2tetris.org
+// and the book "The Elements of Computing Systems"
+// by Nisan and Schocken, MIT Press.
+// File name: DFF.tst
+
+load DFF.hdl,
+compare-to DFF.cmp,
+output-list time%S1.4.1 in out;
+
+set in 0, tick, output;
+tock, output;
+
+set in 1, tick, output;
+tock, output;
+
+set in 0, tick, output;
+tock, output;
+
+set in 1, tick, output;
+tock, output;
+
+set in 1, tick, output;
+tock, output;
+
+set in 1, tick, output;
+tock, output;
+
+set in 0, tick, output;
+tock, output;
+
+set in 0, tick, output;
+tock, output;
+
+set in 1,tick, output;
+tock, output;
+
+set in 0, tick, output;
+tock, output;`,Be=`| time |in |out|
+| 0+   | 0 | 0 |
+| 1    | 0 | 0 |
+| 1+   | 1 | 0 |
+| 2    | 1 | 1 |
+| 2+   | 0 | 1 |
+| 3    | 0 | 0 |
+| 3+   | 1 | 0 |
+| 4    | 1 | 1 |
+| 4+   | 1 | 1 |
+| 5    | 1 | 1 |
+| 5+   | 1 | 1 |
+| 6    | 1 | 1 |
+| 6+   | 0 | 1 |
+| 7    | 0 | 0 |
+| 7+   | 0 | 0 |
+| 8    | 0 | 0 |
+| 8+   | 1 | 0 |
+| 9    | 1 | 1 |
+| 9+   | 0 | 1 |
+| 10   | 0 | 0 |`,Ve=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Bit.hdl
@@ -2047,7 +2105,7 @@ CHIP Bit {
 
     PARTS:
     //// Replace this comment with your code.
-}`,Re=`// This file is part of www.nand2tetris.org
+}`,He=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Bit.tst
@@ -2910,7 +2968,7 @@ tick,
 output;
 
 tock,
-output;`,ze=`| time |in |load|out|
+output;`,Ue=`| time |in |load|out|
 | 0+   | 0 | 0  | 0 |
 | 1    | 0 | 0  | 0 |
 | 1+   | 0 | 1  | 0 |
@@ -3124,7 +3182,7 @@ output;`,ze=`| time |in |load|out|
 | 105+ | 1 | 0  | 0 |
 | 106  | 1 | 0  | 0 |
 | 106+ | 1 | 0  | 0 |
-| 107  | 1 | 0  | 0 |`,Be=`// This file is part of www.nand2tetris.org
+| 107  | 1 | 0  | 0 |`,We=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Register.hdl
@@ -3140,7 +3198,7 @@ CHIP Register {
 
     PARTS:
     //// Replace this comment with your code.
-}`,Ve=`// This file is part of www.nand2tetris.org
+}`,Ge=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Register.tst
@@ -3707,7 +3765,7 @@ tick,
 output;
 
 tock,
-output;`,He=`|time |   in   |load|  out   |
+output;`,Ke=`|time |   in   |load|  out   |
 | 0+  |      0 |  0 |      0 |
 | 1   |      0 |  0 |      0 |
 | 1+  |      0 |  1 |      0 |
@@ -3855,7 +3913,7 @@ output;`,He=`|time |   in   |load|  out   |
 | 72+ |  32767 |  0 | -16385 |
 | 73  |  32767 |  0 | -16385 |
 | 73+ |  32767 |  1 | -16385 |
-| 74  |  32767 |  1 |  32767 |`,Ue=`// This file is part of www.nand2tetris.org
+| 74  |  32767 |  1 |  32767 |`,qe=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: PC.hdl
@@ -3874,7 +3932,7 @@ CHIP PC {
     
     PARTS:
     //// Replace this comment with your code.
-}`,We=`// This file is part of www.nand2tetris.org
+}`,Je=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: PC.tst
@@ -3997,7 +4055,7 @@ tick,
 output;
 
 tock,
-output;`,Ge=`|time |   in   |reset|load | inc |  out   |
+output;`,Ye=`|time |   in   |reset|load | inc |  out   |
 | 0+  |      0 |  0  |  0  |  0  |      0 |
 | 1   |      0 |  0  |  0  |  0  |      0 |
 | 1+  |      0 |  0  |  0  |  1  |      0 |
@@ -4027,7 +4085,7 @@ output;`,Ge=`|time |   in   |reset|load | inc |  out   |
 | 13+ |      0 |  0  |  0  |  1  |      0 |
 | 14  |      0 |  0  |  0  |  1  |      1 |
 | 14+ |  22222 |  1  |  0  |  0  |      1 |
-| 15  |  22222 |  1  |  0  |  0  |      0 |`,Ke=`// This file is part of www.nand2tetris.org
+| 15  |  22222 |  1  |  0  |  0  |      0 |`,Xe=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: RAM8.hdl
@@ -4043,7 +4101,7 @@ CHIP RAM8 {
 
     PARTS:
     //// Replace this comment with your code.
-}`,qe=`// This file is part of www.nand2tetris.org
+}`,Ze=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: RAM8.tst
@@ -4601,7 +4659,7 @@ output;
 set address 7,
 eval,
 output;
-`,Je=`|time |   in   |load|address|  out   |
+`,Qe=`|time |   in   |load|address|  out   |
 | 0+  |      0 |  0 |   0   |      0 |
 | 1   |      0 |  0 |   0   |      0 |
 | 1+  |      0 |  1 |   0   |      0 |
@@ -4773,7 +4831,7 @@ output;
 | 46  |  21845 |  0 |   4   |  21845 |
 | 46  |  21845 |  0 |   5   |  21845 |
 | 46  |  21845 |  0 |   6   |  21845 |
-| 46  |  21845 |  0 |   7   |  21845 |`,Ye=`// This file is part of www.nand2tetris.org
+| 46  |  21845 |  0 |   7   |  21845 |`,$e=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: RAM64.hdl
@@ -4789,7 +4847,7 @@ CHIP RAM64 {
 
     PARTS:
     //// Replace this comment with your code.
-}`,Xe=`// This file is part of www.nand2tetris.org
+}`,et=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: RAM64.tst
@@ -5813,7 +5871,7 @@ eval,
 output;
 set address %B111101,
 eval,
-output;`,Ze=`|time |   in   |load|address|  out   |
+output;`,tt=`|time |   in   |load|address|  out   |
 | 0+  |      0 |  0 |    0  |      0 |
 | 1   |      0 |  0 |    0  |      0 |
 | 1+  |      0 |  1 |    0  |      0 |
@@ -6132,7 +6190,7 @@ output;`,Ze=`|time |   in   |load|address|  out   |
 | 81  |  21845 |  0 |   37  |  21845 |
 | 81  |  21845 |  0 |   45  |  21845 |
 | 81  |  21845 |  0 |   53  |  21845 |
-| 81  |  21845 |  0 |   61  |  21845 |`,Qe=`// This file is part of www.nand2tetris.org
+| 81  |  21845 |  0 |   61  |  21845 |`,nt=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: RAM512.hdl
@@ -6148,7 +6206,7 @@ CHIP RAM512 {
 
     PARTS:
     //// Replace this comment with your code.
-}`,$e=`// This file is part of www.nand2tetris.org
+}`,rt=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: RAM512.tst
@@ -7173,7 +7231,7 @@ output;
 set address %B111101010,
 eval,
 output;
-`,et=`|time |   in   |load|address|  out   |
+`,it=`|time |   in   |load|address|  out   |
 | 0+  |      0 |  0 |    0  |      0 |
 | 1   |      0 |  0 |    0  |      0 |
 | 1+  |      0 |  1 |    0  |      0 |
@@ -7492,7 +7550,7 @@ output;
 | 81  |  21845 |  0 |  298  |  21845 |
 | 81  |  21845 |  0 |  362  |  21845 |
 | 81  |  21845 |  0 |  426  |  21845 |
-| 81  |  21845 |  0 |  490  |  21845 |`,tt=`// This file is part of www.nand2tetris.org
+| 81  |  21845 |  0 |  490  |  21845 |`,at=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: RAM4K.hdl
@@ -7508,7 +7566,7 @@ CHIP RAM4K {
 
     PARTS:
     //// Replace this comment with your code.
-}`,nt=`// This file is part of www.nand2tetris.org
+}`,ot=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: RAM4K.tst
@@ -8532,7 +8590,7 @@ eval,
 output;
 set address %B111101010101,
 eval,
-output;`,rt=`|time |   in   |load|address |  out   |
+output;`,st=`|time |   in   |load|address |  out   |
 | 0+  |      0 |  0 |     0  |      0 |
 | 1   |      0 |  0 |     0  |      0 |
 | 1+  |      0 |  1 |     0  |      0 |
@@ -8851,7 +8909,7 @@ output;`,rt=`|time |   in   |load|address |  out   |
 | 81  |  21845 |  0 |  2389  |  21845 |
 | 81  |  21845 |  0 |  2901  |  21845 |
 | 81  |  21845 |  0 |  3413  |  21845 |
-| 81  |  21845 |  0 |  3925  |  21845 |`,G=`// This file is part of www.nand2tetris.org
+| 81  |  21845 |  0 |  3925  |  21845 |`,U=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: RAM16K.hdl
@@ -8867,7 +8925,7 @@ CHIP RAM16K {
 
     PARTS:
     //// Replace this comment with your code.
-}`,it=`// This file is part of www.nand2tetris.org
+}`,ct=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: RAM16K.tst
@@ -9891,7 +9949,7 @@ eval,
 output;
 set address %B11110101010101,
 eval,
-output;`,at=`|time |   in   |load| address |  out   |
+output;`,lt=`|time |   in   |load| address |  out   |
 | 0+  |      0 |  0 |      0  |      0 |
 | 1   |      0 |  0 |      0  |      0 |
 | 1+  |      0 |  1 |      0  |      0 |
@@ -10210,7 +10268,7 @@ output;`,at=`|time |   in   |load| address |  out   |
 | 81  |  21845 |  0 |   9557  |  21845 |
 | 81  |  21845 |  0 |  11605  |  21845 |
 | 81  |  21845 |  0 |  13653  |  21845 |
-| 81  |  21845 |  0 |  15701  |  21845 |`,ot=e({BUILTIN_CHIPS:()=>st,CHIPS:()=>K,resetFiles:()=>ct,resetTests:()=>lt}),K={"Bit.hdl":Le,"Bit.tst":Re,"Bit.cmp":ze,"Register.hdl":Be,"Register.tst":Ve,"Register.cmp":He,"PC.hdl":Ue,"PC.tst":We,"PC.cmp":Ge,"RAM8.hdl":Ke,"RAM8.tst":qe,"RAM8.cmp":Je,"RAM64.hdl":Ye,"RAM64.tst":Xe,"RAM64.cmp":Ze,"RAM512.hdl":Qe,"RAM512.tst":$e,"RAM512.cmp":et,"RAM4K.hdl":tt,"RAM4K.tst":nt,"RAM4K.cmp":rt,"RAM16K.hdl":G,"RAM16K.tst":it,"RAM16K.cmp":at},st={DFF:Ie};async function ct(e){await e.pushd(`/projects/03`),await t(e,K),await e.popd()}async function lt(e){await e.pushd(`/projects/03`),await i(e,K,`.tst`),await i(e,K,`.cmp`),await e.popd()}var ut=`// This file is part of www.nand2tetris.org
+| 81  |  21845 |  0 |  15701  |  21845 |`,W=e({BUILTIN_CHIPS:()=>ut,CHIPS:()=>G,resetFiles:()=>dt,resetTests:()=>ft}),G={"DFF.hdl":H,"DFF.tst":ze,"DFF.cmp":Be,"Bit.hdl":Ve,"Bit.tst":He,"Bit.cmp":Ue,"Register.hdl":We,"Register.tst":Ge,"Register.cmp":Ke,"PC.hdl":qe,"PC.tst":Je,"PC.cmp":Ye,"RAM8.hdl":Xe,"RAM8.tst":Ze,"RAM8.cmp":Qe,"RAM64.hdl":$e,"RAM64.tst":et,"RAM64.cmp":tt,"RAM512.hdl":nt,"RAM512.tst":rt,"RAM512.cmp":it,"RAM4K.hdl":at,"RAM4K.tst":ot,"RAM4K.cmp":st,"RAM16K.hdl":U,"RAM16K.tst":ct,"RAM16K.cmp":lt},ut={DFF:H};async function dt(e){await e.pushd(`/projects/03`),await t(e,G),await e.popd()}async function ft(e){await e.pushd(`/projects/03`),await i(e,G,`.tst`),await i(e,G,`.cmp`),await e.popd()}var pt=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Mult/Mult.asm
@@ -10218,7 +10276,7 @@ output;`,at=`|time |   in   |load| address |  out   |
 // Multiplies R0 and R1 and stores the result in R2.
 // (R0, R1, R2 refer to RAM[0], RAM[1], and RAM[2], respectively.)
 
-//// Replace this comment with your code.`,dt=`// This file is part of www.nand2tetris.org
+//// Replace this comment with your code.`,mt=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Mult/Mult.tst
@@ -10294,13 +10352,13 @@ repeat 210 {
 }
 set RAM[0] 6,   // Restores R0 and R1 in case the program changed them
 set RAM[1] 7,
-output;`,ft=`|  RAM[0]  |  RAM[1]  |  RAM[2]  |
+output;`,ht=`|  RAM[0]  |  RAM[1]  |  RAM[2]  |
 |       0  |       0  |       0  |
 |       1  |       0  |       0  |
 |       0  |       2  |       0  |
 |       3  |       1  |       3  |
 |       2  |       4  |       8  |
-|       6  |       7  |      42  |`,pt=`// This file is part of www.nand2tetris.org
+|       6  |       7  |      42  |`,gt=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Fill/Fill.asm
@@ -10310,7 +10368,7 @@ output;`,ft=`|  RAM[0]  |  RAM[1]  |  RAM[2]  |
 // (writes "black" in every pixel). When no key is pressed, 
 // the program clears the screen (writes "white" in every pixel).
 
-//// Replace this comment with your code.`,mt=`// This file is part of www.nand2tetris.org
+//// Replace this comment with your code.`,_t=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Fill/Fill.tst
@@ -10322,7 +10380,7 @@ echo "Select the highest speed and 'enable keyboard'. Then press any key for som
 
 repeat {
   ticktock;
-}`,q=`// This file is part of www.nand2tetris.org
+}`,vt=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Fill/FillAutomatic.tst
@@ -10356,10 +10414,10 @@ set RAM[24576] 0,    // the keyboard is untouched
 repeat 1000000 {
   ticktock;
 }
-output;              // tests that the screen is white`,ht=`|RAM[16384]|RAM[17648]|RAM[18349]|RAM[19444]|RAM[20771]|RAM[21031]|RAM[22596]|RAM[23754]|RAM[24575]|
+output;              // tests that the screen is white`,yt=`|RAM[16384]|RAM[17648]|RAM[18349]|RAM[19444]|RAM[20771]|RAM[21031]|RAM[22596]|RAM[23754]|RAM[24575]|
 |       0  |       0  |       0  |       0  |       0  |       0  |       0  |       0  |       0  |
 |      -1  |      -1  |      -1  |      -1  |      -1  |      -1  |      -1  |      -1  |      -1  |
-|       0  |       0  |       0  |       0  |       0  |       0  |       0  |       0  |       0  |`,gt=e({TESTS:()=>J,resetFiles:()=>_t,resetTests:()=>vt}),J={Mult:{"Mult.asm":ut,"Mult.tst":dt,"Mult.cmp":ft},Fill:{"Fill.asm":pt,"Fill.tst":mt,"FillAutomatic.tst":q,"FillAutomatic.cmp":ht}};async function _t(e){await e.pushd(`/projects/04`),await t(e,J),await e.popd()}async function vt(e){await e.pushd(`/projects/04`),await i(e,J,`.tst`),await i(e,J,`.cmp`),await e.popd()}var yt=`// This file is part of www.nand2tetris.org
+|       0  |       0  |       0  |       0  |       0  |       0  |       0  |       0  |       0  |`,bt=e({TESTS:()=>K,resetFiles:()=>xt,resetTests:()=>St}),K={Mult:{"Mult.asm":pt,"Mult.tst":mt,"Mult.cmp":ht},Fill:{"Fill.asm":gt,"Fill.tst":_t,"FillAutomatic.tst":vt,"FillAutomatic.cmp":yt}};async function xt(e){await e.pushd(`/projects/04`),await t(e,K),await e.popd()}async function St(e){await e.pushd(`/projects/04`),await i(e,K,`.tst`),await i(e,K,`.cmp`),await e.popd()}var Ct=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Memory.hdl
@@ -10383,7 +10441,7 @@ CHIP Memory {
 
     PARTS:
     //// Replace this comment with your code.
-}`,bt=`// This file is part of www.nand2tetris.org
+}`,wt=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Memory.tst
@@ -10572,7 +10630,7 @@ while out <> 89 {
 }
 
 clear-echo,
-output;`,xt=`|   in   |load |     address     |  out   |
+output;`,Tt=`|   in   |load |     address     |  out   |
 |  12345 |  1  | 010000000000000 |      0 |
 |  12345 |  1  | 010000000000000 |  12345 |
 |  12345 |  1  | 100000000000000 |      0 |
@@ -10639,7 +10697,7 @@ output;`,xt=`|   in   |load |     address     |  out   |
 |     -1 |  0  | 100101111001111 |      0 |
 |     -1 |  0  | 100011111001111 |      0 |
 |     -1 |  0  | 101111111001111 |      0 |
-|     -1 |  0  | 110000000000000 |     89 |`,St=`// This file is part of www.nand2tetris.org
+|     -1 |  0  | 110000000000000 |     89 |`,Et=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: CPU.hdl
@@ -10674,7 +10732,7 @@ CHIP CPU {
 
     PARTS:
     //// Replace this comment with your code.
-}`,Ct=`// This file is part of www.nand2tetris.org
+}`,Dt=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: CPU.tst
@@ -10822,7 +10880,7 @@ tick, output, tock, output;
 
 set instruction %B0111111111111111, // @32767
 set reset 0;
-tick, output, tock, output;`,wt=`|time| inM  |  instruction   |reset| outM  |writeM |addre| pc  |DRegiste|
+tick, output, tock, output;`,q=`|time| inM  |  instruction   |reset| outM  |writeM |addre| pc  |DRegiste|
 |0+  |     0|0011000000111001|  0  |*******|   0   |    0|    0|      0 |
 |1   |     0|0011000000111001|  0  |*******|   0   |12345|    1|      0 |
 |1+  |     0|1110110000010000|  0  |*******|   0   |12345|    1|  12345 |
@@ -10914,7 +10972,7 @@ tick, output, tock, output;`,wt=`|time| inM  |  instruction   |reset| outM  |wri
 |44+ | 11111|1110001100000111|  1  |*******|   0   | 1000| 1000|      1 |
 |45  | 11111|1110001100000111|  1  |*******|   0   | 1000|    0|      1 |
 |45+ | 11111|0111111111111111|  0  |*******|   0   | 1000|    0|      1 |
-|46  | 11111|0111111111111111|  0  |*******|   0   |32767|    1|      1 |`,Tt=`// This file is part of www.nand2tetris.org
+|46  | 11111|0111111111111111|  0  |*******|   0   |32767|    1|      1 |`,Ot=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: CPU-external.tst
@@ -11061,7 +11119,7 @@ tick, output, tock, output;
 
 set instruction %B0111111111111111, // @32767
 set reset 0;
-tick, output, tock, output;`,Et=`|time| inM  |  instruction   |reset| outM  |writeM |addre| pc  |
+tick, output, tock, output;`,kt=`|time| inM  |  instruction   |reset| outM  |writeM |addre| pc  |
 |0+  |     0|0011000000111001|  0  |*******|   0   |    0|    0|
 |1   |     0|0011000000111001|  0  |*******|   0   |12345|    1|
 |1+  |     0|1110110000010000|  0  |*******|   0   |12345|    1|
@@ -11154,7 +11212,7 @@ tick, output, tock, output;`,Et=`|time| inM  |  instruction   |reset| outM  |wri
 |45  | 11111|1110001100000111|  1  |*******|   0   | 1000|    0|
 |45+ | 11111|0111111111111111|  0  |*******|   0   | 1000|    0|
 |46  | 11111|0111111111111111|  0  |*******|   0   |32767|    1|
-`,Dt=`// This file is part of www.nand2tetris.org
+`,At=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Computer.hdl
@@ -11176,7 +11234,7 @@ CHIP Computer {
 
     PARTS:
     //// Replace this comment with your code.
-}`,Ot=`// This file is part of www.nand2tetris.org
+}`,jt=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: ComputerAdd.tst
@@ -11210,7 +11268,7 @@ set reset 0,
 
 repeat 6 {
     tick, tock, output;
-}`,kt=`|time |reset|ARegister|DRegister|PC[]|RAM16K[0]|RAM16K[1]|RAM16K[2]|
+}`,Mt=`|time |reset|ARegister|DRegister|PC[]|RAM16K[0]|RAM16K[1]|RAM16K[2]|
 | 0   |  0  |       0 |       0 |   0|       0 |       0 |       0 |
 | 1   |  0  |       2 |       0 |   1|       0 |       0 |       0 |
 | 2   |  0  |       2 |       2 |   2|       0 |       0 |       0 |
@@ -11224,7 +11282,7 @@ repeat 6 {
 | 10  |  0  |       3 |       2 |   3|       0 |       0 |       0 |
 | 11  |  0  |       3 |       5 |   4|       0 |       0 |       0 |
 | 12  |  0  |       0 |       5 |   5|       0 |       0 |       0 |
-| 13  |  0  |       0 |       5 |   6|       5 |       0 |       0 |`,At=`// This file is part of www.nand2tetris.org
+| 13  |  0  |       0 |       5 |   6|       5 |       0 |       0 |`,Nt=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: ComputerMax.tst
@@ -11264,7 +11322,7 @@ output;
 repeat 10 {
     tick, tock, output;
 }
-`,jt=`|time |reset|ARegister|DRegister|PC[]|RAM16K[0]|RAM16K[1]|RAM16K[2]|
+`,Pt=`|time |reset|ARegister|DRegister|PC[]|RAM16K[0]|RAM16K[1]|RAM16K[2]|
 | 0   |  0  |       0 |       0 |   0|       3 |       5 |       0 |
 | 1   |  0  |       0 |       0 |   1|       3 |       5 |       0 |
 | 2   |  0  |       0 |       3 |   2|       3 |       5 |       0 |
@@ -11291,7 +11349,7 @@ repeat 10 {
 | 22  |  0  |       0 |   11111 |  11|   23456 |   12345 |       5 |
 | 23  |  0  |       0 |   23456 |  12|   23456 |   12345 |       5 |
 | 24  |  0  |       2 |   23456 |  13|   23456 |   12345 |       5 |
-| 25  |  0  |       2 |   23456 |  14|   23456 |   12345 |   23456 |`,Mt=`// This file is part of www.nand2tetris.org
+| 25  |  0  |       2 |   23456 |  14|   23456 |   12345 |   23456 |`,Ft=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: ComputerRect.tst
@@ -11318,7 +11376,7 @@ output;
 
 repeat 63 {
     tick, tock, output;
-}`,Nt=`|time |ARegister|DRegister|PC[]|RAM16K[0]|RAM16K[1]|RAM16K[2]|
+}`,It=`|time |ARegister|DRegister|PC[]|RAM16K[0]|RAM16K[1]|RAM16K[2]|
 | 0   |       0 |       0 |   0|       4 |       0 |       0 |
 | 1   |       0 |       0 |   1|       4 |       0 |       0 |
 | 2   |       0 |       4 |   2|       4 |       0 |       0 |
@@ -11382,14 +11440,14 @@ repeat 63 {
 | 60  |      16 |       0 |  21|       4 |       0 |       0 |
 | 61  |      10 |       0 |  22|       4 |       0 |       0 |
 | 62  |      10 |       0 |  23|       4 |       0 |       0 |
-| 63  |      23 |       0 |  24|       4 |       0 |       0 |`,Pt=`
+| 63  |      23 |       0 |  24|       4 |       0 |       0 |`,Lt=`
 0000000000000010
 1110110000010000
 0000000000000011
 1110000010010000
 0000000000000000
 1110001100001000
-`,Ft=`0000000000000000
+`,Rt=`0000000000000000
 1111110000010000
 0000000000000001
 1111010011010000
@@ -11404,7 +11462,7 @@ repeat 63 {
 0000000000000010
 1110001100001000
 0000000000001110
-1110101010000111`,It=`
+1110101010000111`,zt=`
 0000000000000000
 1111110000010000
 0000000000010111
@@ -11429,7 +11487,7 @@ repeat 63 {
 0000000000001010
 1110001100000001
 0000000000010111
-1110101010000111`,Lt=`// Tests Max.hack on the CPU emulator. Reads inputs from RAM[0] and RAM[1]
+1110101010000111`,Bt=`// Tests Max.hack on the CPU emulator. Reads inputs from RAM[0] and RAM[1]
 // and asserts the maximum lands in RAM[2].
 
 load Max.hack,
@@ -11452,9 +11510,9 @@ set RAM[2] 0;
 repeat 14 {
   ticktock;
 }
-output;`,Rt=`|  RAM[0]  |  RAM[1]  |  RAM[2]  |
+output;`,Vt=`|  RAM[0]  |  RAM[1]  |  RAM[2]  |
 |       3  |       5  |       5  |
-|   23456  |   12345  |   23456  |`,zt=`// This file is part of www.nand2tetris.org
+|   23456  |   12345  |   23456  |`,Ht=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Screen.hdl
@@ -11482,7 +11540,7 @@ CHIP Screen {
     PARTS:
     BUILTIN Screen;
     CLOCKED in, load;
-}`,Bt=`// This file is part of www.nand2tetris.org
+}`,Ut=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: Keyboard.hdl
@@ -11498,7 +11556,7 @@ CHIP Keyboard {
 
     PARTS:
     BUILTIN Keyboard;
-}`,Vt=`// This file is part of www.nand2tetris.org
+}`,Wt=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: DRegister.hdl
@@ -11518,7 +11576,7 @@ CHIP DRegister {
     PARTS:
     BUILTIN DRegister;
     CLOCKED in, load;
-}`,Ht=`// This file is part of www.nand2tetris.org
+}`,Gt=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: ARegister.hdl
@@ -11538,7 +11596,7 @@ CHIP DRegister {
     PARTS:
     BUILTIN ARegister;
     CLOCKED in, load;
-}`,Ut=`// This file is part of www.nand2tetris.org
+}`,Kt=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: ROM32K.hdl
@@ -11562,7 +11620,7 @@ CHIP DRegister {
 
     PARTS:
     BUILTIN ROM32K;
-}`,Wt=e({BUILTIN_CHIPS:()=>Gt,CHIPS:()=>Y,resetFiles:()=>Kt,resetTests:()=>qt}),Y={"Memory.hdl":yt,"Memory.tst":bt,"Memory.cmp":xt,"CPU.hdl":St,"CPU.tst":Ct,"CPU.cmp":wt,"CPU-external.tst":Tt,"CPU-external.cmp":Et,"Computer.hdl":Dt,"ComputerAdd.tst":Ot,"ComputerAdd.cmp":kt,"ComputerMax.tst":At,"ComputerMax.cmp":jt,"ComputerRect.tst":Mt,"ComputerRect.cmp":Nt,"MaxRam.tst":Lt,"MaxRam.cmp":Rt,"Add.hack":Pt,"Max.hack":Ft,"Rect.hack":It},Gt={Screen:zt,Keyboard:Bt,DRegister:Vt,ARegister:Ht,ROM32K:Ut,RAM16K:G.replace(`//// Replace this comment with your code.`,`BUILTIN RAM16K;`)};async function Kt(e){await e.pushd(`/projects/05`),await t(e,Y),await e.popd()}async function qt(e){await e.pushd(`/projects/05`),await i(e,Y,`.tst`),await i(e,Y,`.cmp`),await e.popd()}var Jt=`// This file is part of www.nand2tetris.org
+}`,J=e({BUILTIN_CHIPS:()=>qt,CHIPS:()=>Y,resetFiles:()=>Jt,resetTests:()=>Yt}),Y={"Memory.hdl":Ct,"Memory.tst":wt,"Memory.cmp":Tt,"CPU.hdl":Et,"CPU.tst":Dt,"CPU.cmp":q,"CPU-external.tst":Ot,"CPU-external.cmp":kt,"Computer.hdl":At,"ComputerAdd.tst":jt,"ComputerAdd.cmp":Mt,"ComputerMax.tst":Nt,"ComputerMax.cmp":Pt,"ComputerRect.tst":Ft,"ComputerRect.cmp":It,"MaxRam.tst":Bt,"MaxRam.cmp":Vt,"Add.hack":Lt,"Max.hack":Rt,"Rect.hack":zt},qt={Screen:Ht,Keyboard:Ut,DRegister:Wt,ARegister:Gt,ROM32K:Kt,RAM16K:U.replace(`//// Replace this comment with your code.`,`BUILTIN RAM16K;`)};async function Jt(e){await e.pushd(`/projects/05`),await t(e,Y),await e.popd()}async function Yt(e){await e.pushd(`/projects/05`),await i(e,Y,`.tst`),await i(e,Y,`.cmp`),await e.popd()}var Xt=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: SimpleAdd/SimpleAdd.vm
@@ -11572,7 +11630,7 @@ CHIP DRegister {
 push constant 7
 push constant 8
 add
-`,Yt=`// This file is part of www.nand2tetris.org
+`,Zt=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: SimpleAdd/SimpleAddVME.tst
@@ -11590,7 +11648,7 @@ repeat 3 {       // SimpleAdd.vm has 3 VM commands
 // Outputs the stack pointer and the value at the stack's base
 compare-to SimpleAdd.cmp,
 output-list RAM[0]%D2.6.2 RAM[256]%D2.6.2;
-output;`,Xt=`// This file is part of www.nand2tetris.org
+output;`,Qt=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: SimpleAdd/SimpleAdd.tst
@@ -11608,9 +11666,9 @@ repeat 60 {      // enough cycles to complete the execution
 compare-to SimpleAdd.cmp,
 output-list RAM[0]%D2.6.2 RAM[256]%D2.6.2;
 output;
-`,Zt=`|  RAM[0]  | RAM[256] |
+`,$t=`|  RAM[0]  | RAM[256] |
 |     257  |      15  |
-`,Qt=`// This file is part of www.nand2tetris.org
+`,en=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: StackTest/StackTest.vm
@@ -11655,7 +11713,7 @@ and
 push constant 82
 or
 not
-`,$t=`// This file is part of www.nand2tetris.org
+`,tn=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: StackTest/StackTestVME.tst
@@ -11677,7 +11735,7 @@ output-list RAM[0]%D2.6.2
 output;
 output-list RAM[261]%D2.6.2 RAM[262]%D2.6.2 RAM[263]%D2.6.2 RAM[264]%D2.6.2 RAM[265]%D2.6.2;
 output;
-`,en=`// This file is part of www.nand2tetris.org
+`,nn=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: StackTest/StackTest.tst
@@ -11698,11 +11756,11 @@ output-list RAM[0]%D2.6.2
 output;
 output-list RAM[261]%D2.6.2 RAM[262]%D2.6.2 RAM[263]%D2.6.2 RAM[264]%D2.6.2 RAM[265]%D2.6.2;
 output;
-`,tn=`|  RAM[0]  | RAM[256] | RAM[257] | RAM[258] | RAM[259] | RAM[260] |
+`,rn=`|  RAM[0]  | RAM[256] | RAM[257] | RAM[258] | RAM[259] | RAM[260] |
 |     266  |      -1  |       0  |       0  |       0  |      -1  |
 | RAM[261] | RAM[262] | RAM[263] | RAM[264] | RAM[265] |
 |       0  |      -1  |       0  |       0  |     -91  |
-`,nn=`// This file is part of www.nand2tetris.org
+`,an=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: BasicTest/BasicTest.vm
@@ -11734,7 +11792,7 @@ add
 sub
 push temp 6
 add
-`,rn=`// This file is part of www.nand2tetris.org
+`,on=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: BasicTest/BasicTestVME.tst
@@ -11761,7 +11819,7 @@ output-list RAM[256]%D1.6.1 RAM[300]%D1.6.1 RAM[401]%D1.6.1
             RAM[402]%D1.6.1 RAM[3006]%D1.6.1 RAM[3012]%D1.6.1
             RAM[3015]%D1.6.1 RAM[11]%D1.6.1;
 output;
-`,an=`// This file is part of www.nand2tetris.org
+`,sn=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: BasicTest/BasicTest.tst
@@ -11787,8 +11845,8 @@ output-list RAM[256]%D1.6.1 RAM[300]%D1.6.1 RAM[401]%D1.6.1
             RAM[402]%D1.6.1 RAM[3006]%D1.6.1 RAM[3012]%D1.6.1
             RAM[3015]%D1.6.1 RAM[11]%D1.6.1;
 output;
-`,on=`|RAM[256]|RAM[300]|RAM[401]|RAM[402]|RAM[3006|RAM[3012|RAM[3015|RAM[11] |
-|    472 |     10 |     21 |     22 |     36 |     42 |     45 |    510 |`,sn=`// This file is part of www.nand2tetris.org
+`,cn=`|RAM[256]|RAM[300]|RAM[401]|RAM[402]|RAM[3006|RAM[3012|RAM[3015|RAM[11] |
+|    472 |     10 |     21 |     22 |     36 |     42 |     45 |    510 |`,ln=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: PointerTest/PointerTest.vm
@@ -11811,7 +11869,7 @@ push this 2
 sub
 push that 6
 add
-`,cn=`// This file is part of www.nand2tetris.org
+`,un=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: PointerTest/PointerTestVME.tst
@@ -11832,7 +11890,7 @@ compare-to PointerTest.cmp,
 output-list RAM[256]%D1.6.1 RAM[3]%D1.6.1 RAM[4]%D1.6.1
             RAM[3032]%D1.6.1 RAM[3046]%D1.6.1;
 output;
-`,ln=`// This file is part of www.nand2tetris.org
+`,dn=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: PointerTest/PointerTest.tst
@@ -11852,8 +11910,8 @@ compare-to PointerTest.cmp,
 output-list RAM[256]%D1.6.1 RAM[3]%D1.6.1 
             RAM[4]%D1.6.1 RAM[3032]%D1.6.1 RAM[3046]%D1.6.1;
 output;
-`,un=`|RAM[256]| RAM[3] | RAM[4] |RAM[3032|RAM[3046|
-  |   6084 |   3030 |   3040 |     32 |     46 |`,dn=`// This file is part of www.nand2tetris.org
+`,fn=`|RAM[256]| RAM[3] | RAM[4] |RAM[3032|RAM[3046|
+  |   6084 |   3030 |   3040 |     32 |     46 |`,pn=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: StaticTest/StaticTest.vm
@@ -11871,7 +11929,7 @@ push static 1
 sub
 push static 8
 add
-`,fn=`// This file is part of www.nand2tetris.org
+`,mn=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: StaticTest/StaticTestVME.tst
@@ -11890,7 +11948,7 @@ repeat 11 {    // StaticTest.vm has 11 VM commands
 compare-to StaticTest.cmp,
 output-list RAM[256]%D1.6.1;
 output;
-`,pn=`// This file is part of www.nand2tetris.org
+`,hn=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: StaticTest/StaticTest.tst
@@ -11908,8 +11966,8 @@ repeat 200 {       // enough cycles to complete the execution
 compare-to StaticTest.cmp,
 output-list RAM[256]%D1.6.1;
 output;
-`,mn=`|RAM[256]|
-|   1110 |`,hn=e({VMS:()=>X,resetFiles:()=>gn,resetTests:()=>_n}),X={SimpleAdd:{"SimpleAdd.vm":Jt,"SimpleAddVME.tst":Yt,"SimpleAdd.cmp":Zt,"SimpleAdd.tst":Xt},StackTest:{"StackTest.vm":Qt,"StackTestVME.tst":$t,"StackTest.cmp":tn,"StackTest.tst":en},BasicTest:{"BasicTest.vm":nn,"BasicTestVME.tst":rn,"BasicTest.cmp":on,"BasicTest.tst":an},PointerTest:{"PointerTest.vm":sn,"PointerTestVME.tst":cn,"PointerTest.cmp":un,"PointerTest.tst":ln},StaticTest:{"StaticTest.vm":dn,"StaticTestVME.tst":fn,"StaticTest.cmp":mn,"StaticTest.tst":pn}};async function gn(e){await e.pushd(`/projects/07`),await t(e,X),await e.popd()}async function _n(e){await e.pushd(`/projects/07`),await i(e,X,`.tst`),await i(e,X,`VME.tst`),await i(e,X,`.cmp`),await e.popd()}var vn=`// This file is part of www.nand2tetris.org
+`,gn=`|RAM[256]|
+|   1110 |`,_n=e({VMS:()=>X,resetFiles:()=>vn,resetTests:()=>yn}),X={SimpleAdd:{"SimpleAdd.vm":Xt,"SimpleAddVME.tst":Zt,"SimpleAdd.cmp":$t,"SimpleAdd.tst":Qt},StackTest:{"StackTest.vm":en,"StackTestVME.tst":tn,"StackTest.cmp":rn,"StackTest.tst":nn},BasicTest:{"BasicTest.vm":an,"BasicTestVME.tst":on,"BasicTest.cmp":cn,"BasicTest.tst":sn},PointerTest:{"PointerTest.vm":ln,"PointerTestVME.tst":un,"PointerTest.cmp":fn,"PointerTest.tst":dn},StaticTest:{"StaticTest.vm":pn,"StaticTestVME.tst":mn,"StaticTest.cmp":gn,"StaticTest.tst":hn}};async function vn(e){await e.pushd(`/projects/07`),await t(e,X),await e.popd()}async function yn(e){await e.pushd(`/projects/07`),await i(e,X,`.tst`),await i(e,X,`VME.tst`),await i(e,X,`.cmp`),await e.popd()}var bn=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: BasicLoop/BasicLoop.vm
@@ -11932,7 +11990,7 @@ label LOOP
 	push argument 0
 	if-goto LOOP        // if n > 0, goto LOOP
 	push local 0        // else, pushes sum to the stack's top
-`,yn=`// This file is part of www.nand2tetris.org
+`,xn=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: BasicLoop/BasicLoopVME.tst
@@ -11956,7 +12014,7 @@ repeat 33 {
 compare-to BasicLoop.cmp,
 output-list RAM[0]%D1.6.1 RAM[256]%D1.6.1;
 output;
-`,bn=`// This file is part of www.nand2tetris.org
+`,Sn=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: BasicLoop/BasicLoop.tst
@@ -11980,9 +12038,9 @@ repeat 600 {
 compare-to BasicLoop.cmp,
 output-list RAM[0]%D1.6.1 RAM[256]%D1.6.1;
 output;
-`,xn=`| RAM[0] |RAM[256]|
+`,Cn=`| RAM[0] |RAM[256]|
 |    257 |      6 |
-`,Sn=`// This file is part of www.nand2tetris.org
+`,wn=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: FibonacciSeries/FibonacciSeries.vm
@@ -12027,7 +12085,7 @@ label COMPUTE_ELEMENT
     goto LOOP
 
 label END
-`,Cn=`// This file is part of www.nand2tetris.org
+`,Tn=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: FibonacciSeries/FibonacciSeriesVME.tst
@@ -12054,7 +12112,7 @@ compare-to FibonacciSeries.cmp,
 output-list RAM[3000]%D1.6.2 RAM[3001]%D1.6.2 RAM[3002]%D1.6.2
             RAM[3003]%D1.6.2 RAM[3004]%D1.6.2 RAM[3005]%D1.6.2;
 output;
-`,wn=`// This file is part of www.nand2tetris.org
+`,En=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: FibonacciSeries/FibonacciSeries.tst
@@ -12081,9 +12139,9 @@ compare-to FibonacciSeries.cmp,
 output-list RAM[3000]%D1.6.2 RAM[3001]%D1.6.2 RAM[3002]%D1.6.2
             RAM[3003]%D1.6.2 RAM[3004]%D1.6.2 RAM[3005]%D1.6.2;
 output;
-`,Tn=`|RAM[3000]|RAM[3001]|RAM[3002]|RAM[3003]|RAM[3004]|RAM[3005]|
+`,Dn=`|RAM[3000]|RAM[3001]|RAM[3002]|RAM[3003]|RAM[3004]|RAM[3005]|
 |      0  |      1  |      1  |      2  |      3  |      5  |
-`,En=`// This file is part of www.nand2tetris.org
+`,On=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: SimpleFunction/SimpleFunction.vm
@@ -12101,7 +12159,7 @@ function SimpleFunction.test 2
 	push argument 1
 	sub
 	return
-`,Dn=`// This file is part of www.nand2tetris.org
+`,kn=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: SimpleFunction/SimpleFunctionVME.tst
@@ -12174,7 +12232,7 @@ compare-to SimpleFunction.cmp,
 output-list RAM[0]%D1.6.1 RAM[1]%D1.6.1 RAM[2]%D1.6.1
             RAM[3]%D1.6.1 RAM[4]%D1.6.1 RAM[310]%D1.6.1;
 output;
-`,On=`// This file is part of www.nand2tetris.org
+`,An=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: SimpleFunction/SimpleFunction.tst
@@ -12247,9 +12305,9 @@ compare-to SimpleFunction.cmp,
 output-list RAM[0]%D1.6.1 RAM[1]%D1.6.1 RAM[2]%D1.6.1
             RAM[3]%D1.6.1 RAM[4]%D1.6.1 RAM[310]%D1.6.1;
 output;
-`,kn=`| RAM[0] | RAM[1] | RAM[2] | RAM[3] | RAM[4] |RAM[310]|
+`,jn=`| RAM[0] | RAM[1] | RAM[2] | RAM[3] | RAM[4] |RAM[310]|
 |    311 |    305 |    300 |   3010 |   4010 |   1196 |
-`,An=`// This file is part of www.nand2tetris.org
+`,Mn=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: NestedCall/Sys.vm
@@ -12323,7 +12381,7 @@ function Sys.add12 0
     push constant 12
     add
     return
-`,jn=`// This file is part of www.nand2tetris.org
+`,Nn=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: NestedCall/NestedCallVME.tst
@@ -12409,7 +12467,7 @@ repeat 50 {
 compare-to NestedCall.cmp,
 output-list RAM[0]%D1.6.1 RAM[1]%D1.6.1 RAM[2]%D1.6.1 RAM[3]%D1.6.1 RAM[4]%D1.6.1 RAM[5]%D1.6.1 RAM[6]%D1.6.1;
 output;
-`,Mn=`// This file is part of www.nand2tetris.org
+`,Pn=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: NestedCall/NestedCall.tst
@@ -12496,9 +12554,9 @@ repeat 4000 {
 compare-to NestedCall.cmp,
 output-list RAM[0]%D1.6.1 RAM[1]%D1.6.1 RAM[2]%D1.6.1 RAM[3]%D1.6.1 RAM[4]%D1.6.1 RAM[5]%D1.6.1 RAM[6]%D1.6.1;
 output;
-`,Nn=`| RAM[0] | RAM[1] | RAM[2] | RAM[3] | RAM[4] | RAM[5] | RAM[6] |
+`,Fn=`| RAM[0] | RAM[1] | RAM[2] | RAM[3] | RAM[4] | RAM[5] | RAM[6] |
 |    261 |    261 |    256 |   4000 |   5000 |    135 |    246 |
-`,Pn=`// This file is part of www.nand2tetris.org
+`,In=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: FibonacciElement/Main.vm
@@ -12527,7 +12585,7 @@ label N_GE_2               // Otherwise, return fib(n - 2) + fib(n - 1).
 	call Main.fibonacci 1  // Compute fib(n - 1).
 	add                    // Add the two results.
 	return
-`,Fn=`// This file is part of www.nand2tetris.org
+`,Ln=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: FibonacciElement/Sys.vm
@@ -12544,7 +12602,7 @@ function Sys.init 0
 	// Calls the function, informing that one argument was pushed onto the stack
 	call Main.fibonacci 1
 label END  
-	goto END  // loops infinitely`,In=`// This file is part of www.nand2tetris.org
+	goto END  // loops infinitely`,Rn=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: FibonacciElementVME.tst
@@ -12569,7 +12627,7 @@ repeat 110 {
 compare-to FibonacciElement.cmp,
 output-list RAM[0]%D1.6.1 RAM[261]%D1.6.1;
 output;
-`,Ln=`
+`,zn=`
 // This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
@@ -12592,9 +12650,9 @@ repeat 6000 {
 compare-to FibonacciElement.cmp,
 output-list RAM[0]%D1.6.1 RAM[261]%D1.6.1;
 output;
-`,Rn=`| RAM[0] |RAM[261]|
+`,Bn=`| RAM[0] |RAM[261]|
 |    262 |      3 |
-`,zn=`// This file is part of www.nand2tetris.org
+`,Vn=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: StaticsTest/Class1.vm
@@ -12613,7 +12671,7 @@ function Class1.get 0
 	push static 0
 	push static 1
 	sub
-	return`,Bn=`// This file is part of www.nand2tetris.org
+	return`,Hn=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: StaticsTest/Class2.vm
@@ -12632,7 +12690,7 @@ function Class2.get 0
 	push static 0
 	push static 1
 	sub
-	return`,Vn=`// This file is part of www.nand2tetris.org
+	return`,Un=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: StaticsTest/Sys.vm
@@ -12652,7 +12710,7 @@ function Sys.init 0
 	call Class1.get 0
 	call Class2.get 0
 label END
-	goto END`,Hn=`// This file is part of www.nand2tetris.org
+	goto END`,Wn=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: StaticsTest/StaticsTestVME.tst
@@ -12675,7 +12733,7 @@ repeat 36 {
 compare-to StaticsTest.cmp,
 output-list RAM[0]%D1.6.1 RAM[261]%D1.6.1 RAM[262]%D1.6.1;
 output;
-`,Un=`// This file is part of www.nand2tetris.org
+`,Gn=`// This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
 // File name: StaticsTest/StaticsTest.tst
@@ -12694,6 +12752,6 @@ repeat 2500 {
 compare-to StaticsTest.cmp,
 output-list RAM[0]%D1.6.1 RAM[261]%D1.6.1 RAM[262]%D1.6.1;
 output;
-`,Wn=`| RAM[0] |RAM[261]|RAM[262]|
+`,Kn=`| RAM[0] |RAM[261]|RAM[262]|
 |    263 |     -2 |      8 |
-`,Gn=e({VMS:()=>Z,resetFiles:()=>Kn,resetTests:()=>qn}),Z={BasicLoop:{"BasicLoop.vm":vn,"BasicLoopVME.tst":yn,"BasicLoop.cmp":xn,"BasicLoop.tst":bn},FibonacciSeries:{"FibonacciSeries.vm":Sn,"FibonacciSeriesVME.tst":Cn,"FibonacciSeries.cmp":Tn,"FibonacciSeries.tst":wn},SimpleFunction:{"SimpleFunction.vm":En,"SimpleFunctionVME.tst":Dn,"SimpleFunction.cmp":kn,"SimpleFunction.tst":On},NestedCall:{"Sys.vm":An,"NestedCallVME.tst":jn,"NestedCall.cmp":Nn,"NestedCall.tst":Mn},FibonacciElement:{"Sys.vm":Fn,"Main.vm":Pn,"FibonacciElementVME.tst":In,"FibonacciElement.cmp":Rn,"FibonacciElement.tst":Ln},StaticsTest:{"Class1.vm":zn,"Class2.vm":Bn,"Sys.vm":Vn,"StaticsTestVME.tst":Hn,"StaticsTest.cmp":Wn,"StaticsTest.tst":Un}};async function Kn(e){await e.pushd(`/projects/08`),await t(e,Z),await e.popd()}async function qn(e){await e.pushd(`/projects/08`),await i(e,Z,`.tst`),await i(e,Z,`VME.tst`),await i(e,Z,`.cmp`),await e.popd()}var Q={1:H,2:Me,3:ot,4:gt,5:Wt,6:n,7:hn,8:Gn},$=Object.keys(Q),Jn={1:U,2:W,3:K,4:J,5:Y,6:r,7:X,8:Z},Yn=async(e,t=$)=>{for(let n of t)await Q[n].resetFiles(e)},Xn=async(e,t=$)=>{for(let n of t)await Q[n].resetTests(e)},Zn=async e=>{await a(e,Jn,`/`,!1)};({...U,...W,...K,...Y,...X,...Z});export{Zn as createFiles,Yn as resetFiles,Xn as resetTests};
+`,qn=e({VMS:()=>Z,resetFiles:()=>Jn,resetTests:()=>Yn}),Z={BasicLoop:{"BasicLoop.vm":bn,"BasicLoopVME.tst":xn,"BasicLoop.cmp":Cn,"BasicLoop.tst":Sn},FibonacciSeries:{"FibonacciSeries.vm":wn,"FibonacciSeriesVME.tst":Tn,"FibonacciSeries.cmp":Dn,"FibonacciSeries.tst":En},SimpleFunction:{"SimpleFunction.vm":On,"SimpleFunctionVME.tst":kn,"SimpleFunction.cmp":jn,"SimpleFunction.tst":An},NestedCall:{"Sys.vm":Mn,"NestedCallVME.tst":Nn,"NestedCall.cmp":Fn,"NestedCall.tst":Pn},FibonacciElement:{"Sys.vm":Ln,"Main.vm":In,"FibonacciElementVME.tst":Rn,"FibonacciElement.cmp":Bn,"FibonacciElement.tst":zn},StaticsTest:{"Class1.vm":Vn,"Class2.vm":Hn,"Sys.vm":Un,"StaticsTestVME.tst":Wn,"StaticsTest.cmp":Kn,"StaticsTest.tst":Gn}};async function Jn(e){await e.pushd(`/projects/08`),await t(e,Z),await e.popd()}async function Yn(e){await e.pushd(`/projects/08`),await i(e,Z,`.tst`),await i(e,Z,`VME.tst`),await i(e,Z,`.cmp`),await e.popd()}var Xn={"01":R,"02":B,"03":W,"05":J},Q={1:R,2:B,3:W,4:bt,5:J,6:n,7:_n,8:qn},$=Object.keys(Q),Zn={1:z,2:V,3:G,4:K,5:Y,6:r,7:X,8:Z},Qn=async(e,t=$)=>{for(let n of t)await Q[n].resetFiles(e)},$n=async(e,t=$)=>{for(let n of t)await Q[n].resetTests(e)},er=async e=>{await a(e,Zn,`/`,!1)};({...z,...V,...G,...Y,...X,...Z});export{Xn as ChipProjects,er as createFiles,Qn as resetFiles,$n as resetTests};
